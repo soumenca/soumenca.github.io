@@ -14,7 +14,8 @@
     },
     {
       "tag": "p",
-      "text": "Benchmarking MRI Representations for Deep Learning-Based Focal Cortical Dysplasia Segmentation\nGhosh S, Phamnguyen J, Arya AS, Mandal S, Goswami T, Vashistha R. 2026. Preprint.\nRead on arXiv."
+      "text": "Benchmarking MRI Representations for Deep Learning-Based Focal Cortical Dysplasia Segmentation\nGhosh S, Phamnguyen J, Arya AS, Mandal S, Goswami T, Vashistha R. 2026.\nAccepted at the 11th International Conference on Computer Vision and Image Processing (CVIP 2026), National Institute of Technology Calicut, Kozhikode, Kerala, India, 9–12 December 2026. Preprint available.\nRead on arXiv.",
+      "id": "mri-benchmarking-cvip-2026"
     },
     {
       "tag": "p",
@@ -122,8 +123,8 @@
           "url": "https://arxiv.org/abs/2608.03185"
         },
         {
-          "label": "MRI benchmarking preprint",
-          "url": "https://arxiv.org/abs/2607.15605"
+          "label": "MRI benchmarking — accepted at CVIP 2026",
+          "url": "publications.html#mri-benchmarking-cvip-2026"
         },
         {
           "label": "OHBM 2024 abstract",
@@ -348,6 +349,12 @@
     {
       "tag": "h2",
       "text": "Latest news"
+    },
+    {
+      "tag": "p",
+      "text": "October 2026 · CVIP paper accepted\nBenchmarking MRI Representations for Deep Learning-Based Focal Cortical Dysplasia Segmentation has been accepted at the 11th International Conference on Computer Vision and Image Processing (CVIP 2026), scheduled for 9–12 December 2026 at the National Institute of Technology Calicut, Kozhikode, Kerala, India.",
+      "link_label": "View paper details ↗",
+      "link_url": "publications.html#mri-benchmarking-cvip-2026"
     },
     {
       "tag": "p",
