@@ -39,7 +39,7 @@
     },
     {
       "tag": "p",
-      "text": "Stress-Testing Cross-Cancer Generalizability of 3D NnU-Net for PET-CT Tumor Segmentation: Multi-cohort Evaluation with Novel Oesophageal and Lung Cancer Datasets\nGhosh S, Hannan CJ, Vashistha R, Kundu P, Brosda S, Aoude LG, Lonie J, Nathanson A, Ng J, Barbour AP, Vegh V.\nSoumen Ghosh and Christine Jestin Hannan contributed equally as joint first authors.\nInternational Conference on Computer Vision and Image Processing (CVIP 2025), Indian Institute of Technology Ropar, Rupnagar, India.\nComputer Vision and Image Processing. Communications in Computer and Information Science, vol. 2924, pp. 169–180. Springer, Cham (2027). Published online 22 December 2026.",
+      "text": "Stress-Testing Cross-Cancer Generalizability of 3D NnU-Net for PET-CT Tumor Segmentation: Multi-cohort Evaluation with Novel Oesophageal and Lung Cancer Datasets\nGhosh S, Hannan CJ, Vashistha R, Kundu P, Brosda S, Aoude LG, Lonie J, Nathanson A, Ng J, Barbour AP, Vegh V.\nInternational Conference on Computer Vision and Image Processing (CVIP 2025), Indian Institute of Technology Ropar, Rupnagar, India.\nSpringer, CCIS 2924, pp. 169–180 (2027).",
       "id": "pet-ct-cvip-2025",
       "source_url": "https://doi.org/10.1007/978-3-032-48949-4_13",
       "source_label": "Springer chapter"
